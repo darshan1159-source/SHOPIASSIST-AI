@@ -1,0 +1,1019 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro",
+      "brand": "Apple",
+      "category": "smartphones",
+      "price": 134900,
+      "rating": 4.8,
+      "description": "Latest iPhone with A17 Pro chip, titanium design, and advanced camera system with Pro photography features"
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S24 Ultra",
+      "brand": "Samsung",
+      "category": "smartphones",
+      "price": 98950,
+      "rating": 4.7,
+      "description": "Flagship Android phone with S Pen, 200MP camera, AI features and stunning display"
+    },
+    {
+      "id": 3,
+      "name": "OnePlus 13",
+      "brand": "OnePlus",
+      "category": "smartphones",
+      "price": 62985,
+      "rating": 4.6,
+      "description": "Fast charging flagship with Snapdragon 8 Gen 3, 100W charging and smooth OxygenOS"
+    },
+    {
+      "id": 4,
+      "name": "Vivo X200 Pro",
+      "brand": "Vivo",
+      "category": "smartphones",
+      "price": 79990,
+      "rating": 4.5,
+      "description": "Camera-focused flagship with Zeiss optics and excellent low-light photography"
+    },
+    {
+      "id": 5,
+      "name": "Realme GT 7 Pro",
+      "brand": "Realme",
+      "category": "smartphones",
+      "price": 44499,
+      "rating": 4.4,
+      "description": "Gaming-focused phone with powerful processor and high refresh rate display"
+    },
+    {
+      "id": 6,
+      "name": "Redmi Note 13 Pro",
+      "brand": "Redmi",
+      "category": "smartphones",
+      "price": 23999,
+      "rating": 4.3,
+      "description": "Budget smartphone with 108MP camera, 5000mAh battery and AMOLED display"
+    },
+    {
+      "id": 7,
+      "name": "iQOO 13",
+      "brand": "iQOO",
+      "category": "smartphones",
+      "price": 54998,
+      "rating": 4.5,
+      "description": "Gaming beast with latest Snapdragon chip and advanced cooling system"
+    },
+    {
+      "id": 8,
+      "name": "Nothing Phone 2",
+      "brand": "Nothing",
+      "category": "smartphones",
+      "price": 44999,
+      "rating": 4.4,
+      "description": "Unique design with glyph interface, clean Android and flagship performance"
+    },
+    {
+      "id": 9,
+      "name": "Oppo Find X8",
+      "brand": "Oppo",
+      "category": "smartphones",
+      "price": 56999,
+      "rating": 4.5,
+      "description": "Premium phone with excellent camera, fast charging and sleek design"
+    },
+    {
+      "id": 10,
+      "name": "Poco X7 Pro 5G",
+      "brand": "Poco",
+      "category": "smartphones",
+      "price": 22499,
+      "rating": 4.2,
+      "description": "Value for money 5G phone with good performance and large battery"
+    },
+    {
+      "id": 11,
+      "name": "Motorola Edge 60 Pro",
+      "brand": "Motorola",
+      "category": "smartphones",
+      "price": 25479,
+      "rating": 4.3,
+      "description": "Clean Android experience with good cameras and fast charging"
+    },
+    {
+      "id": 12,
+      "name": "Samsung Galaxy A56 5G",
+      "brand": "Samsung",
+      "category": "smartphones",
+      "price": 35999,
+      "rating": 4.4,
+      "description": "Mid-range Samsung with One UI, good cameras and 5G connectivity"
+    },
+    {
+      "id": 13,
+      "name": "OnePlus Nord CE 5",
+      "brand": "OnePlus",
+      "category": "smartphones",
+      "price": 24076,
+      "rating": 4.3,
+      "description": "Affordable OnePlus phone with core features and clean software"
+    },
+    {
+      "id": 14,
+      "name": "Vivo V50",
+      "brand": "Vivo",
+      "category": "smartphones",
+      "price": 29999,
+      "rating": 4.3,
+      "description": "Selfie-focused phone with great front camera and slim design"
+    },
+    {
+      "id": 15,
+      "name": "Realme 15 Pro 5G",
+      "brand": "Realme",
+      "category": "smartphones",
+      "price": 24099,
+      "rating": 4.2,
+      "description": "Budget 5G phone with good battery life and decent cameras"
+    },
+    {
+      "id": 16,
+      "name": "Xiaomi 14 Civi",
+      "brand": "Xiaomi",
+      "category": "smartphones",
+      "price": 42999,
+      "rating": 4.4,
+      "description": "Stylish mid-range phone with Leica cameras and premium build"
+    },
+    {
+      "id": 17,
+      "name": "Google Pixel 9a",
+      "brand": "Google",
+      "category": "smartphones",
+      "price": 40799,
+      "rating": 4.6,
+      "description": "Pure Android experience with excellent computational photography"
+    },
+    {
+      "id": 18,
+      "name": "Samsung Galaxy M35 5G",
+      "brand": "Samsung",
+      "category": "smartphones",
+      "price": 19999,
+      "rating": 4.2,
+      "description": "Budget Samsung with good battery, AMOLED screen and 5G"
+    },
+    {
+      "id": 19,
+      "name": "Poco F7 5G",
+      "brand": "Poco",
+      "category": "smartphones",
+      "price": 30999,
+      "rating": 4.3,
+      "description": "Performance-focused phone with flagship killer pricing"
+    },
+    {
+      "id": 20,
+      "name": "Moto G96 5G",
+      "brand": "Motorola",
+      "category": "smartphones",
+      "price": 15959,
+      "rating": 4.1,
+      "description": "Entry-level 5G phone with clean Android and good build quality"
+    },
+    {
+      "id": 21,
+      "name": "MacBook Air M3",
+      "brand": "Apple",
+      "category": "laptops",
+      "price": 114900,
+      "rating": 4.9,
+      "description": "Lightweight laptop with M3 chip, 18-hour battery and stunning Retina display"
+    },
+    {
+      "id": 22,
+      "name": "Dell XPS 13",
+      "brand": "Dell",
+      "category": "laptops",
+      "price": 89999,
+      "rating": 4.6,
+      "description": "Premium Windows laptop with InfinityEdge display and powerful performance"
+    },
+    {
+      "id": 23,
+      "name": "HP Victus 16 Gaming",
+      "brand": "HP",
+      "category": "laptops",
+      "price": 89990,
+      "rating": 4.5,
+      "description": "Gaming laptop with Intel Core i5, 16GB RAM, RTX 4050 graphics"
+    },
+    {
+      "id": 24,
+      "name": "Lenovo ThinkBook 16",
+      "brand": "Lenovo",
+      "category": "laptops",
+      "price": 49990,
+      "rating": 4.4,
+      "description": "Business laptop with AMD Ryzen 5, 16GB RAM and professional build"
+    },
+    {
+      "id": 25,
+      "name": "ASUS ROG Strix G15",
+      "brand": "ASUS",
+      "category": "laptops",
+      "price": 79999,
+      "rating": 4.5,
+      "description": "Gaming beast with RTX 4060, AMD Ryzen 7, 144Hz display and RGB keyboard"
+    },
+    {
+      "id": 26,
+      "name": "Acer Aspire 7",
+      "brand": "Acer",
+      "category": "laptops",
+      "price": 48990,
+      "rating": 4.3,
+      "description": "Mid-range gaming laptop with Core i5, 16GB RAM and dedicated graphics"
+    },
+    {
+      "id": 27,
+      "name": "HP 15 Laptop",
+      "brand": "HP",
+      "category": "laptops",
+      "price": 36999,
+      "rating": 4.2,
+      "description": "Everyday laptop with Core i3, 8GB RAM, 512GB SSD for students and work"
+    },
+    {
+      "id": 28,
+      "name": "Lenovo LOQ 15 Gaming",
+      "brand": "Lenovo",
+      "category": "laptops",
+      "price": 70990,
+      "rating": 4.4,
+      "description": "Affordable gaming laptop with RTX 4050, 12GB RAM and gaming mode"
+    },
+    {
+      "id": 29,
+      "name": "Samsung Galaxy Book 4",
+      "brand": "Samsung",
+      "category": "laptops",
+      "price": 40990,
+      "rating": 4.3,
+      "description": "Portable laptop with Intel Core i3, 8GB RAM and sleek design"
+    },
+    {
+      "id": 30,
+      "name": "Acer One 14",
+      "brand": "Acer",
+      "category": "laptops",
+      "price": 22990,
+      "rating": 4.0,
+      "description": "Budget laptop for basic tasks with Core i3 and 8GB RAM"
+    },
+    {
+      "id": 31,
+      "name": "MacBook Pro 14 M3",
+      "brand": "Apple",
+      "category": "laptops",
+      "price": 169900,
+      "rating": 4.9,
+      "description": "Professional laptop with M3 Pro chip, stunning display for creative work"
+    },
+    {
+      "id": 32,
+      "name": "MSI Katana 15",
+      "brand": "MSI",
+      "category": "laptops",
+      "price": 85990,
+      "rating": 4.4,
+      "description": "Gaming laptop with latest Intel processor and NVIDIA graphics"
+    },
+    {
+      "id": 33,
+      "name": "HP Pavilion 15",
+      "brand": "HP",
+      "category": "laptops",
+      "price": 54990,
+      "rating": 4.3,
+      "description": "Versatile laptop for work and entertainment with good build quality"
+    },
+    {
+      "id": 34,
+      "name": "Dell Inspiron 15",
+      "brand": "Dell",
+      "category": "laptops",
+      "price": 42990,
+      "rating": 4.2,
+      "description": "Reliable laptop for everyday use with ample storage and connectivity"
+    },
+    {
+      "id": 35,
+      "name": "ASUS VivoBook 15",
+      "brand": "ASUS",
+      "category": "laptops",
+      "price": 38990,
+      "rating": 4.1,
+      "description": "Affordable laptop with NanoEdge display and ergonomic design"
+    },
+    {
+      "id": 36,
+      "name": "Nike Air Max 270",
+      "brand": "Nike",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 12995,
+      "rating": 4.6,
+      "description": "Iconic sneakers with max air cushioning for all-day comfort and style"
+    },
+    {
+      "id": 37,
+      "name": "Adidas Ultraboost 23",
+      "brand": "Adidas",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 17999,
+      "rating": 4.7,
+      "description": "Premium running shoes with boost technology and primeknit upper"
+    },
+    {
+      "id": 38,
+      "name": "Puma RS-X Bold",
+      "brand": "Puma",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 8999,
+      "rating": 4.5,
+      "description": "Retro-inspired chunky sneakers with bold colors and comfortable fit"
+    },
+    {
+      "id": 39,
+      "name": "Reebok Classic Leather",
+      "brand": "Reebok",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 7018,
+      "rating": 4.4,
+      "description": "Timeless classic sneakers in premium leather with vintage appeal"
+    },
+    {
+      "id": 40,
+      "name": "Nike Revolution 7",
+      "brand": "Nike",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 3995,
+      "rating": 4.3,
+      "description": "Affordable running shoes with responsive cushioning for daily training"
+    },
+    {
+      "id": 41,
+      "name": "Adidas Lite Racer 3.0",
+      "brand": "Adidas",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 4499,
+      "rating": 4.2,
+      "description": "Lightweight casual sneakers perfect for everyday wear"
+    },
+    {
+      "id": 42,
+      "name": "Puma Suede Classic",
+      "brand": "Puma",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 5999,
+      "rating": 4.5,
+      "description": "Iconic suede sneakers that never go out of style"
+    },
+    {
+      "id": 43,
+      "name": "Sparx Running Shoes",
+      "brand": "Sparx",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 1499,
+      "rating": 4.1,
+      "description": "Budget-friendly running shoes from India's popular Relaxo brand"
+    },
+    {
+      "id": 44,
+      "name": "Bata Formal Shoes",
+      "brand": "Bata",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 2499,
+      "rating": 4.2,
+      "description": "Classic formal leather shoes for office and formal occasions"
+    },
+    {
+      "id": 45,
+      "name": "Red Chief Boots",
+      "brand": "Red Chief",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 3999,
+      "rating": 4.3,
+      "description": "Rugged leather boots with excellent durability and comfort"
+    },
+    {
+      "id": 46,
+      "name": "Campus North Plus",
+      "brand": "Campus",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 1899,
+      "rating": 4.2,
+      "description": "Affordable sports shoes with memory foam insole"
+    },
+    {
+      "id": 47,
+      "name": "Nike Air Jordan 1",
+      "brand": "Nike",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 12795,
+      "rating": 4.8,
+      "description": "Iconic basketball sneakers with legendary style and comfort"
+    },
+    {
+      "id": 48,
+      "name": "Adidas Stan Smith",
+      "brand": "Adidas",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 8999,
+      "rating": 4.6,
+      "description": "Minimalist tennis-inspired sneakers that go with everything"
+    },
+    {
+      "id": 49,
+      "name": "Woodland Outdoor Shoes",
+      "brand": "Woodland",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 3495,
+      "rating": 4.4,
+      "description": "Durable outdoor shoes perfect for hiking and adventure"
+    },
+    {
+      "id": 50,
+      "name": "Liberty Fortune Formal",
+      "brand": "Liberty",
+      "category": "shoes",
+      "subcategory": "mens_shoes",
+      "price": 1999,
+      "rating": 4.0,
+      "description": "Affordable formal shoes for office and events"
+    },
+    {
+      "id": 51,
+      "name": "Nike Air Zoom Pegasus",
+      "brand": "Nike",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 10995,
+      "rating": 4.6,
+      "description": "Women's running shoes with responsive cushioning and breathable design"
+    },
+    {
+      "id": 52,
+      "name": "Adidas Cloudfoam Pure",
+      "brand": "Adidas",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 5999,
+      "rating": 4.4,
+      "description": "Comfortable lifestyle sneakers with cloudfoam cushioning"
+    },
+    {
+      "id": 53,
+      "name": "Puma Carina 2.0",
+      "brand": "Puma",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 4499,
+      "rating": 4.3,
+      "description": "Trendy platform sneakers with retro California vibes"
+    },
+    {
+      "id": 54,
+      "name": "Bata Heels",
+      "brand": "Bata",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 1999,
+      "rating": 4.1,
+      "description": "Elegant formal heels for office and parties"
+    },
+    {
+      "id": 55,
+      "name": "Metro Sandals",
+      "brand": "Metro",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 1499,
+      "rating": 4.0,
+      "description": "Stylish casual sandals for everyday wear"
+    },
+    {
+      "id": 56,
+      "name": "Sketchers Go Walk",
+      "brand": "Sketchers",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 5499,
+      "rating": 4.5,
+      "description": "Ultra-lightweight walking shoes with excellent comfort"
+    },
+    {
+      "id": 57,
+      "name": "Relaxo Flite Slippers",
+      "brand": "Relaxo",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 299,
+      "rating": 4.2,
+      "description": "Affordable comfortable slippers for home use"
+    },
+    {
+      "id": 58,
+      "name": "Nike Free Run",
+      "brand": "Nike",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 8995,
+      "rating": 4.5,
+      "description": "Flexible running shoes with natural motion feel"
+    },
+    {
+      "id": 59,
+      "name": "Inc.5 Formal Heels",
+      "brand": "Inc.5",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 2499,
+      "rating": 4.2,
+      "description": "Elegant formal footwear for professional women"
+    },
+    {
+      "id": 60,
+      "name": "Campus Luna Walking",
+      "brand": "Campus",
+      "category": "shoes",
+      "subcategory": "womens_shoes",
+      "price": 1699,
+      "rating": 4.1,
+      "description": "Comfortable walking shoes with memory tech insole"
+    },
+    {
+      "id": 61,
+      "name": "Allen Solly Formal Shirt",
+      "brand": "Allen Solly",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1499,
+      "rating": 4.3,
+      "description": "Premium formal cotton shirt perfect for office wear"
+    },
+    {
+      "id": 62,
+      "name": "Peter England Trousers",
+      "brand": "Peter England",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1299,
+      "rating": 4.2,
+      "description": "Comfortable formal trousers with wrinkle-free fabric"
+    },
+    {
+      "id": 63,
+      "name": "Van Heusen Blazer",
+      "brand": "Van Heusen",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 4999,
+      "rating": 4.4,
+      "description": "Stylish blazer for formal and semi-formal occasions"
+    },
+    {
+      "id": 64,
+      "name": "Adidas T-Shirt",
+      "brand": "Adidas",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1299,
+      "rating": 4.3,
+      "description": "Sports t-shirt with moisture-wicking fabric"
+    },
+    {
+      "id": 65,
+      "name": "Nike Dri-FIT T-Shirt",
+      "brand": "Nike",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1599,
+      "rating": 4.4,
+      "description": "Performance t-shirt with sweat-wicking technology"
+    },
+    {
+      "id": 66,
+      "name": "Puma Track Pants",
+      "brand": "Puma",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1999,
+      "rating": 4.2,
+      "description": "Comfortable track pants for gym and casual wear"
+    },
+    {
+      "id": 67,
+      "name": "Levis 511 Jeans",
+      "brand": "Levis",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 3499,
+      "rating": 4.5,
+      "description": "Slim fit denim jeans with classic styling"
+    },
+    {
+      "id": 68,
+      "name": "Roadster Casual Shirt",
+      "brand": "Roadster",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 899,
+      "rating": 4.1,
+      "description": "Trendy casual shirt for weekend outings"
+    },
+    {
+      "id": 69,
+      "name": "Jack & Jones Hoodie",
+      "brand": "Jack & Jones",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 2499,
+      "rating": 4.3,
+      "description": "Comfortable hooded sweatshirt for winter"
+    },
+    {
+      "id": 70,
+      "name": "H&M Chinos",
+      "brand": "H&M",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1999,
+      "rating": 4.2,
+      "description": "Slim fit chinos for smart casual look"
+    },
+    {
+      "id": 71,
+      "name": "Uniqlo Airism T-Shirt",
+      "brand": "Uniqlo",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 990,
+      "rating": 4.4,
+      "description": "Lightweight moisture-wicking t-shirt perfect for hot weather"
+    },
+    {
+      "id": 72,
+      "name": "Arrow Formal Shirt",
+      "brand": "Arrow",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1799,
+      "rating": 4.3,
+      "description": "Premium formal shirt with stain-resistant technology"
+    },
+    {
+      "id": 73,
+      "name": "Raymond Suit",
+      "brand": "Raymond",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 12999,
+      "rating": 4.6,
+      "description": "Complete formal suit with jacket and trousers"
+    },
+    {
+      "id": 74,
+      "name": "Wrogn Casual Shirt",
+      "brand": "Wrogn",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1299,
+      "rating": 4.2,
+      "description": "Trendy casual shirt from Virat Kohli's brand"
+    },
+    {
+      "id": 75,
+      "name": "US Polo Polo T-Shirt",
+      "brand": "US Polo",
+      "category": "clothing",
+      "subcategory": "mens_clothing",
+      "price": 1499,
+      "rating": 4.3,
+      "description": "Classic polo t-shirt for smart casual wear"
+    },
+    {
+      "id": 76,
+      "name": "Biba Kurti",
+      "brand": "Biba",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 1999,
+      "rating": 4.4,
+      "description": "Elegant ethnic kurti with traditional prints and modern fit"
+    },
+    {
+      "id": 77,
+      "name": "W For Woman Kurta Set",
+      "brand": "W",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 2499,
+      "rating": 4.3,
+      "description": "Complete ethnic outfit with kurta and palazzo"
+    },
+    {
+      "id": 78,
+      "name": "FabIndia Cotton Saree",
+      "brand": "FabIndia",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 3999,
+      "rating": 4.5,
+      "description": "Handwoven cotton saree with traditional designs"
+    },
+    {
+      "id": 79,
+      "name": "Zara Dress",
+      "brand": "Zara",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 3499,
+      "rating": 4.4,
+      "description": "Trendy western dress for parties and events"
+    },
+    {
+      "id": 80,
+      "name": "H&M Top",
+      "brand": "H&M",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 999,
+      "rating": 4.2,
+      "description": "Casual top for everyday wear"
+    },
+    {
+      "id": 81,
+      "name": "Forever 21 Jeans",
+      "brand": "Forever 21",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 1999,
+      "rating": 4.1,
+      "description": "Stylish skinny jeans with stretch fabric"
+    },
+    {
+      "id": 82,
+      "name": "Mango Blazer",
+      "brand": "Mango",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 4999,
+      "rating": 4.3,
+      "description": "Professional blazer for office and formal events"
+    },
+    {
+      "id": 83,
+      "name": "Global Desi Dress",
+      "brand": "Global Desi",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 2299,
+      "rating": 4.2,
+      "description": "Indo-western fusion dress with unique prints"
+    },
+    {
+      "id": 84,
+      "name": "Aurelia Palazzo Set",
+      "brand": "Aurelia",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 1799,
+      "rating": 4.3,
+      "description": "Comfortable palazzo set for casual wear"
+    },
+    {
+      "id": 85,
+      "name": "AND Formal Shirt",
+      "brand": "AND",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 1599,
+      "rating": 4.2,
+      "description": "Professional formal shirt for working women"
+    },
+    {
+      "id": 86,
+      "name": "Libas Anarkali Suit",
+      "brand": "Libas",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 2999,
+      "rating": 4.4,
+      "description": "Beautiful anarkali suit for festivals and weddings"
+    },
+    {
+      "id": 87,
+      "name": "Vero Moda Dress",
+      "brand": "Vero Moda",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 2799,
+      "rating": 4.3,
+      "description": "Stylish western dress for parties"
+    },
+    {
+      "id": 88,
+      "name": "Westside Leggings",
+      "brand": "Westside",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 699,
+      "rating": 4.1,
+      "description": "Comfortable cotton leggings for daily wear"
+    },
+    {
+      "id": 89,
+      "name": "Max Maxi Dress",
+      "brand": "Max",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 1499,
+      "rating": 4.2,
+      "description": "Flowy maxi dress perfect for summer"
+    },
+    {
+      "id": 90,
+      "name": "Manyavar Ethnic Wear",
+      "brand": "Manyavar",
+      "category": "clothing",
+      "subcategory": "womens_clothing",
+      "price": 8999,
+      "rating": 4.5,
+      "description": "Premium ethnic wear for special occasions"
+    },
+    {
+      "id": 91,
+      "name": "LG Refrigerator 260L",
+      "brand": "LG",
+      "category": "appliances",
+      "subcategory": "kitchen",
+      "price": 24990,
+      "rating": 4.4,
+      "description": "Double door refrigerator with smart inverter compressor and energy efficiency"
+    },
+    {
+      "id": 92,
+      "name": "Samsung Washing Machine 7kg",
+      "brand": "Samsung",
+      "category": "appliances",
+      "subcategory": "laundry",
+      "price": 21990,
+      "rating": 4.3,
+      "description": "Fully automatic top load washing machine with digital inverter"
+    },
+    {
+      "id": 93,
+      "name": "Whirlpool AC 1.5 Ton",
+      "brand": "Whirlpool",
+      "category": "appliances",
+      "subcategory": "cooling",
+      "price": 32990,
+      "rating": 4.4,
+      "description": "Split AC with 3-star rating and copper condenser for efficient cooling"
+    },
+    {
+      "id": 94,
+      "name": "Panasonic Microwave Oven",
+      "brand": "Panasonic",
+      "category": "appliances",
+      "subcategory": "kitchen",
+      "price": 7990,
+      "rating": 4.2,
+      "description": "20L solo microwave oven perfect for reheating and cooking"
+    },
+    {
+      "id": 95,
+      "name": "Philips Air Fryer",
+      "brand": "Philips",
+      "category": "appliances",
+      "subcategory": "kitchen",
+      "price": 8995,
+      "rating": 4.5,
+      "description": "Healthy air fryer with rapid air technology for oil-free cooking"
+    },
+    {
+      "id": 96,
+      "name": "Mi Air Purifier 3H",
+      "brand": "Mi",
+      "category": "appliances",
+      "subcategory": "air_quality",
+      "price": 10999,
+      "rating": 4.3,
+      "description": "Smart air purifier with HEPA filter and real-time air quality monitoring"
+    },
+    {
+      "id": 97,
+      "name": "Dyson Vacuum Cleaner",
+      "brand": "Dyson",
+      "category": "appliances",
+      "subcategory": "cleaning",
+      "price": 34990,
+      "rating": 4.6,
+      "description": "Cordless vacuum cleaner with powerful suction and advanced filtration"
+    },
+    {
+      "id": 98,
+      "name": "Havells Water Purifier",
+      "brand": "Havells",
+      "category": "appliances",
+      "subcategory": "water",
+      "price": 12990,
+      "rating": 4.3,
+      "description": "RO+UV water purifier with 7-stage purification"
+    },
+    {
+      "id": 99,
+      "name": "Prestige Induction Cooktop",
+      "brand": "Prestige",
+      "category": "appliances",
+      "subcategory": "kitchen",
+      "price": 2499,
+      "rating": 4.2,
+      "description": "Induction cooktop with preset cooking menus"
+    },
+    {
+      "id": 100,
+      "name": "Bajaj Mixer Grinder",
+      "brand": "Bajaj",
+      "category": "appliances",
+      "subcategory": "kitchen",
+      "price": 3499,
+      "rating": 4.1,
+      "description": "750W mixer grinder with 3 jars for all grinding needs"
+    },
+    {
+      "id": 101,
+      "name": "Kent RO Water Purifier",
+      "brand": "Kent",
+      "category": "appliances",
+      "subcategory": "water",
+      "price": 15990,
+      "rating": 4.4,
+      "description": "Advanced RO purifier with mineral retention technology"
+    },
+    {
+      "id": 102,
+      "name": "Voltas Air Cooler",
+      "brand": "Voltas",
+      "category": "appliances",
+      "subcategory": "cooling",
+      "price": 8990,
+      "rating": 4.2,
+      "description": "Desert air cooler with honeycomb pads and remote control"
+    },
+    {
+      "id": 103,
+      "name": "Crompton Geyser 15L",
+      "brand": "Crompton",
+      "category": "appliances",
+      "subcategory": "bathroom",
+      "price": 6990,
+      "rating": 4.3,
+      "description": "Storage water heater with rust-proof body and safety valve"
+    },
+    {
+      "id": 104,
+      "name": "Philips Iron",
+      "brand": "Philips",
+      "category": "appliances",
+      "subcategory": "garment_care",
+      "price": 1999,
+      "rating": 4.2,
+      "description": "Steam iron with non-stick soleplate and auto shut-off"
+    },
+    {
+      "id": 105,
+      "name": "Inalsa Wet Grinder",
+      "brand": "Inalsa",
+      "category": "appliances",
+      "subcategory": "kitchen",
+      "price": 4999,
+      "rating": 4.1,
+      "description": "Tilting wet grinder for making idli and dosa batter"
+    }
+  ]
+}
